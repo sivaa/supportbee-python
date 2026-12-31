@@ -1,12 +1,14 @@
-supportbee-python
-=================
-Python Library for SupportBee APIs
+# SupportBee Python client
 
-- Install
+This Python client wraps the SupportBee API for working with tickets, assignments and replies. The examples below use the original client interface.
+
+*Historical API client, 2013.*
+
+## Installation
 
 `pip install https://github.com/sivaa/supportbee-python/archive/master.zip`
 
-- Quick Start
+## Quick start
 
 ```
 
@@ -87,7 +89,7 @@ Python Library for SupportBee APIs
 	
 ```
 
-# TODO
+## TODO
 * Release on PyPi
 * Add tests
 * Implement remaining APIs (User/Agent/Group, Label, Attachment, Snippet, Webhooks & Reports)
